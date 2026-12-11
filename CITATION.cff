@@ -1,24 +1,7 @@
 cff-version: 1.0.1
-message: "Please cite this project using these metadata."
+message: "Cite este projeto utilizando estes dados."
 authors:
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names:
-  - name-suffix: "Professor"
-    given-names: 
-    family-names:
-    affiliation: "PUC Minas"
-title: ""
-version: 1.0.0
-date-released: 2024-01-14
-url: ""
-
+  - family-names: Valentim
+    given-names: Fernando Vieira da Rocha
+title: "Secure Door IoT"
+url: "https://github.com/ICEI-PUC-Minas-EC-TI/pmg-ec-2026-2-Iot-2-secure-door-aws-iot2-fernando"
