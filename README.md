@@ -74,7 +74,6 @@ Todo o código está em [Codigo/](Codigo/README.md), mantendo a estrutura origin
 - [Introdução](Documentacao/01-Introduc%C3%A3o.md)
 - [Metodologias Ágeis](Documentacao/02-Metodologias%20%C3%81geis.md)
 - [Desenvolvimento](Documentacao/03-Desenvolvimento.md)
-- [Testes](Documentacao/04-Testes.md)
 - [Conclusão](Documentacao/05-Conclus%C3%A3o.md)
 - [Referências](Documentacao/06-Refer%C3%AAncias.md)
 
