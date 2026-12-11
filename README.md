@@ -2,15 +2,27 @@
 
 ## Campus
 
+Coração Eucarístico
+
 ## Curso
+
+Engenharia da Computação
 
 ## Semestre
 
+5º semestre
+
 ## Disciplina
+
+IoT 2
 
 ## Integrantes
 
+Fernando Vieira da Rocha Valentim
+
 ## Orientador
+
+Mario Guimaraes Buratto
 
 ## Resumo
 
@@ -168,6 +180,8 @@ Todas as rotas usam `POST`. As solicitações exigem `issued_at` e `signature` a
 
 Esta cópia não inclui `Codigo/core/main/secrets.h` nem a biblioteca vendorizada `qrcodegen`. O firmware usa ambos; para compilá-lo, é necessário fornecê-los separadamente.
 
+Configure `secrets.h` localmente com `WIFI_SSID`, `WIFI_PASSWORD`, `IOT_ENDPOINT`, `THING_NAME`, `ROOT_CA`, `DEVICE_CERT` e `PRIVATE_KEY`. Não publique credenciais ou chaves privadas. O [manual de utilização](Manual/manual%20de%20utiliza%C3%A7%C3%A3o.md) detalha a preparação e o pareamento.
+
 A partir de `Codigo/core/`, compile com `idf.py build`, depois grave e abra o monitor serial:
 
 ```bash
@@ -202,6 +216,8 @@ O acesso offline verifica UIDs em cache apenas quando o Wi-Fi está desconectado
 ## Aplicativo Flutter
 
 Execute a partir de `Codigo/app/`. Adicione `-d linux` para Linux desktop.
+
+O Flutter não lê `.env`: para informar a URL do backend, use `--dart-define=PAIRING_URL=<function-url>`. O Terraform configura `IOT_ENDPOINT` e `THING_NAME` como variáveis de ambiente do Lambda.
 
 | Modo | Comando |
 | --- | --- |

@@ -2,6 +2,8 @@
 
 Execute a partir de `Codigo/app/`. Adicione `-d linux` para Linux desktop.
 
+O aplicativo não lê `.env`. Para usar outra URL do backend, passe `PAIRING_URL` com `--dart-define`, conforme abaixo.
+
 | Modo | Comando |
 | --- | --- |
 | Demonstração em memória | `flutter run` |

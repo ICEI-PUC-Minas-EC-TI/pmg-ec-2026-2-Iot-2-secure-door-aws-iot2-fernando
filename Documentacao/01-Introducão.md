@@ -1,17 +1,19 @@
 # Introdução
 
-Texto descritivo com a visão geral do projeto abordado. Inclui o contexto, o problema, os objetivos, a justificativa e o público-alvo do projeto.
+O Secure Door IoT é um projeto de controle de acesso a uma porta com ESP32, leitor RFID, servo, visor OLED, controle infravermelho, aplicativo Flutter e serviços AWS. O ESP32 se comunica com o AWS IoT Core por MQTT; o aplicativo se comunica com o backend Go no AWS Lambda por HTTPS. O DynamoDB armazena cartões, pareamentos, proprietários e tentativas de acesso.
 
 ## Problema
 
-Nesse momento você deve apresentar o problema que o seu projeto deve  resolver. Descreva também o contexto em que essa aplicação será usada, se  houver: empresa, tecnologias, etc. 
+O projeto trata da autorização de acesso à porta por cartão RFID e, quando configurado, por um segundo passo TOTP. A decisão online é feita pelo backend; o firmware possui um cache local de UIDs para acesso offline quando o Wi-Fi está desconectado.
 
 ## Objetivos
 
-Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um projeto para solucionar o problema apresentado acima. 
+- Parear a porta com o aplicativo usando o código exibido no OLED e a chave pública do proprietário.
+- Consultar o estado do cartão e aplicar uma política de acesso somente RFID ou RFID seguida de TOTP.
+- Exibir as tentativas recentes e o horário dos comandos de abertura no aplicativo.
 
-Apresente também alguns (pelo menos 2) objetivos específicos dependendo de onde você vai querer concentrar a sua prática investigativa, ou como você vai aprofundar no seu trabalho.
- 
-## Público-Alvo
+## Público-alvo
 
-Descreva quem serão as pessoas que usarão o projeto. A ideia é, dentro do possível, conhecer um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, etc.
+Proprietário que pareia a porta pelo aplicativo e configura sua política de acesso; pessoas que apresentam cartões RFID para solicitar acesso.
+
+Mais detalhes sobre o funcionamento estão no [README principal](../README.md).
