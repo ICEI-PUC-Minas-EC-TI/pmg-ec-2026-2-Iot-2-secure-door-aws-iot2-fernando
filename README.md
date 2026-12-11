@@ -61,10 +61,6 @@ Todo o código está em [Codigo/](Codigo/README.md), mantendo a estrutura origin
 
 [README do banco de dados](Banco%20de%20Dados/README.md)
 
-## Apresentação
-
-[README da apresentação](Apresentacao/README.md)
-
 ## Manual de Utilização
 
 [Manual](Manual/manual%20de%20utiliza%C3%A7%C3%A3o.md)

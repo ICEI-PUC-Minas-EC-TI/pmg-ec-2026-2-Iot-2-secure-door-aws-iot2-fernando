@@ -14,6 +14,8 @@ ESP-IDF, Go, Flutter, Terraform, AWS IoT Core, AWS Lambda e DynamoDB. Os comando
 
 ## Divisão de papéis
 
+O projeto foi desenvolvido individualmente por Fernando Vieira da Rocha Valentim.
+
 ## Processo de trabalho
 
 Ao longo das quatro sprints, o desenvolvimento foi acompanhado de forma incremental, permitindo revisar o que havia sido implementado e ajustar as próximas atividades.
