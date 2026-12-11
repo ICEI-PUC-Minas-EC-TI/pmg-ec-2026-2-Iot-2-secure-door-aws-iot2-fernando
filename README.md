@@ -1,59 +1,46 @@
-# TÍTULO DO PROJETO
+# Secure Door IoT
 
-`CAMPUS`
+## Campus
 
-`CURSO`
+## Curso
 
-`SEMESTRE`
+## Semestre
 
-`DISCIPLINA`
-
+## Disciplina
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-
 ## Orientador
-
-* Nome completo do professor 1 (Nome do professor de IoT1)
-* Nome completo do professor 2 (Nome do professor de Banco de Dados)
 
 ## Resumo
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+Projeto de porta com ESP32, RFID e autenticação TOTP. O firmware se comunica com o AWS IoT Core por MQTT; o aplicativo Flutter se comunica com um backend Go no AWS Lambda por HTTPS. O DynamoDB armazena cartões, dados de pareamento, proprietários e tentativas de acesso.
 
-# Código (do arduino ou esp32)
+## Código
 
-<li><a href="Codigo/README.md"> Código Fonte (.ino)</a></li>
+Todo o código está em [Codigo/](Codigo/README.md), mantendo a estrutura original: [firmware ESP32](Codigo/core/), [backend Go](Codigo/backend/), [aplicativo Flutter](Codigo/app/) e [Terraform](Codigo/terraform/). O README de `Codigo/` contém as instruções e os detalhes do projeto.
 
-# Aplicativo para Smartphone
+## Aplicativo
 
-<li><a href="App/README.md"> Aplicativo </a></li>
+[README do aplicativo](App/README.md)
 
-# Apresentação
+## Banco de Dados
 
-<ol>
-<li><a href="Apresentacao/README.md"> Vídeo do Funcionamento</a></li>
-<li><a href="Apresentacao/README.md"> Fotos do Projeto</a></li>
-</ol>
+[README do banco de dados](Banco%20de%20Dados/README.md)
 
-# Manual de Utilização
+## Apresentação
 
-<li><a href="Manual/manual de utilização.md"> Manual de Utilização</a></li>
+[README da apresentação](Apresentacao/README.md)
 
+## Manual de Utilização
 
-# Documentação
+[Manual](Manual/manual%20de%20utiliza%C3%A7%C3%A3o.md)
 
-<ol>
-<li><a href="Documentacao/01-Introducão.md"> Introdução</a></li>
-<li><a href="Documentacao/02-Metodologias Ágeis.md"> Metodologias Ágeis</a></li>
-<li><a href="Documentacao/03-Desenvolvimento.md"> Desenvolvimento </a></li>
-<li><a href="Documentacao/04-Testes.md"> Testes </a></li>
-<li><a href="Documentacao/05-Conclusão.md"> Conclusão </a></li>
-<li><a href="Documentacao/06-Referências.md"> Referências </a></li>
-</ol>
+## Documentação
 
+- [Introdução](Documentacao/01-Introduc%C3%A3o.md)
+- [Metodologias Ágeis](Documentacao/02-Metodologias%20%C3%81geis.md)
+- [Desenvolvimento](Documentacao/03-Desenvolvimento.md)
+- [Testes](Documentacao/04-Testes.md)
+- [Conclusão](Documentacao/05-Conclus%C3%A3o.md)
+- [Referências](Documentacao/06-Refer%C3%AAncias.md)

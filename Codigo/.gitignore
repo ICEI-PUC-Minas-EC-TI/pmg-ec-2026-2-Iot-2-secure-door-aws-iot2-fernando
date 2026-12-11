@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+
+/core/main/secrets.h
+/terraform/.terraform/
+/terraform/*.tfstate
+/terraform/*.tfstate.*
+/terraform/.terraform.tfstate.lock.info
+/core/build/
+/core/managed_components/
+/core/sdkconfig
+/core/sdkconfig.old
+/backend/build/

@@ -1,3 +1,3 @@
-# Código do App
+# Aplicativo Flutter
 
-Mantenha neste diretório todo o código do Aplicativo. Para isso, salve aqui os arquivos .aia e o APK, ambos gerados pelo App Inventor.
+O código do aplicativo permanece em [`Codigo/app/`](../Codigo/app/). Consulte o [README do código](../Codigo/README.md#aplicativo-flutter) para as telas e os comandos de execução.

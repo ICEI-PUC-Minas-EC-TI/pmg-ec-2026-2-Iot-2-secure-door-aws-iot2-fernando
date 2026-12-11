@@ -1,0 +1,2 @@
+# Reserve enough app flash for the existing Wi-Fi and display firmware.
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
